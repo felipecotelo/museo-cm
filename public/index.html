@@ -398,12 +398,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opac
 /* ---- Revisión de diseño dic-2026 (Playwright) ---- */
 /* 1. Vitrina en celu: 2 columnas en vez de 1 */
 @media (max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 14px 16px}}
-/* 2. Puntitos del carrusel: barra de progreso que entra en el ancho */
+/* 2. Puntitos del carrusel: en la compu, barra de progreso que entra en el ancho (en el celu queda como antes) */
+@media (min-width:821px){
 .hero-dots{left:50%;right:auto;transform:translateX(-50%);width:min(calc(100% - 56px),340px);top:11px;gap:2px;height:3px}
-@media (max-width:820px){.hero-dots{top:8px;width:min(calc(100% - 48px),340px)}}
 .hero-dots i{flex:1 1 0;width:auto;height:3px;border-radius:2px;min-width:0}
 .hero-dots i.on{width:auto;flex:3 1 0}
-.tab .tl-x{}
+}
 @media (max-width:760px){.tab .tl-x{display:none}}
 /* 3. Barra de secciones siempre a mano en el celu (abajo, al alcance del pulgar) */
 @media (max-width:760px){
